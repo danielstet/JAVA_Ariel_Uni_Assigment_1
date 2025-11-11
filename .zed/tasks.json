@@ -1,0 +1,11 @@
+[
+  {
+    "label": "Run Java",
+    "command": "./run.sh",
+    "type": "shell",
+    "group": {
+      "kind": "build",
+      "isDefault": true
+    }
+  }
+]
