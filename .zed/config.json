@@ -1,0 +1,6 @@
+{
+  "java": {
+    "classPath": ["libs/biuoop-1.4.jar"],
+    "sourcePath": ["src"]
+  }
+}
