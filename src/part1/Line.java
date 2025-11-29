@@ -202,7 +202,6 @@ public class Line {
         return (sameDirection || inverseDirection);
     }
 
-
     // If this line does not intersect with the rectangle, return null.
     // Otherwise, return the closest intersection point to the
     // start of the line.

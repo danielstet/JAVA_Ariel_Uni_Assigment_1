@@ -67,7 +67,7 @@ public class Game {
 
             // -- Blocks --
             for (int r = 0; r < ROWS; r ++){
-                for (int i = 0; i < BLOCKS_PER_ROW - 4 - r; i++){
+                for (int i = 0; i < BLOCKS_PER_ROW - r; i++){
                     Rectangle rect = new Rectangle(new Point(720 - (i * 70), 100 + (r * 30)), 60, 20);
                     Block border = new Block(rect, Shape.get_color_by_row_num(r));
                     environment.addCollidable(border);
